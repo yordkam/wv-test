@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="container">@color/black</color>
+    <color name="fabBg">#999999</color>
+    <color name="fabIcon">@color/white</color>
+    <color name="textTitle">@color/white</color>
+    <color name="textSubtitle">#CCFFFFFF</color>
+    <color name="singleCard">#333333</color>
+</resources>

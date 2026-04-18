@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="container">@color/white</color>
+    <color name="carouselImageBg">#A52E2E</color>
+    <color name="fabBg">@color/white</color>
+    <color name="fabIcon">@color/black</color>
+    <color name="textTitle">#DE000000</color>
+    <color name="textSubtitle">#8F000000</color>
+    <color name="singleCard">@color/white</color>
+</resources>

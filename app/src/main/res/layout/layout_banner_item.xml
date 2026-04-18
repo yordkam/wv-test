@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/pagerBanner"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        tools:background="@color/darkGrey" />
+
+    <me.relex.circleindicator.CircleIndicator3
+        android:id="@+id/circleIndicator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="@dimen/spacing_normal"
+        app:ci_animator="@animator/indicator_no_animator"
+        app:ci_drawable="@drawable/banner_indicator_active"
+        app:ci_drawable_unselected="@drawable/banner_indicator"
+        app:ci_height="12dp"
+        app:ci_width="12dp" />
+
+</FrameLayout>

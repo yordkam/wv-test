@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme.DayNight" parent="AppTheme">
+        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimaryDark">@android:color/darker_gray</item>
+        <item name="colorAccent">@android:color/holo_orange_light</item>
+    </style>
+
+    <style name="TextTitle" parent="AppTheme.DayNight">
+        <item name="android:textColor">@color/textTitle</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/txt_size_large</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+
+    <style name="TextSubtitle" parent="AppTheme.DayNight">
+        <item name="android:textColor">@color/textSubtitle</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">@dimen/txt_size_normal</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+</resources>
